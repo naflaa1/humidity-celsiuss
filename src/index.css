@@ -1,0 +1,220 @@
+.temperature-calculator {
+  max-width: 400px;
+  margin: 0 auto;
+  font-family: Arial, sans-serif;
+}
+
+.temperature-calculator label {
+  display: block;
+  margin: 1rem;
+  font-weight: bold;
+}
+
+.temperature-calculator input {
+  width: 100%;
+  padding: 7px;
+  margin-top: 3px;
+  margin-bottom: 1rem;
+  font-size: 1rem;
+}
+
+.error-message {
+  color: red;
+  margin-top: 0.5rem;
+}
+
+.temperature-calculator h3 {
+  margin-top: 1.5rem;
+  color: #290b6d;
+  font-weight: 600;
+  background-color: #fbe5e5;
+  padding: 8px;
+  border-radius: 3px;
+}
+
+.temperature-calculator button {
+  margin-top: 1rem;
+  padding: 8px 12px;
+  font-size: 1rem;
+  cursor: pointer;
+  background-color: #6f00ff;
+  color: white;
+  border: none;
+  border-radius: 4px;
+}
+
+.temperature-calculator button:hover {
+  background-color: #0056b3;
+}
+
+@media (max-width: 500px) {
+  .temperature-calculator {
+    padding: 0 1rem;
+  }
+}
+.temperature-calculator {
+  max-width: 400px;
+  margin:0 auto;
+  font-family: Arial, sans-serif;
+  border: 2px solid #151313; /* light gray border */
+  border-radius: 8px;       /* rounded corners */
+  padding: 20px;            /* add spacing inside */
+  background-color: #1b8279; /* optional light background */
+}
+
+
+.container { display: flex; 
+  align-items: center; 
+  justify-content: center;
+   position: relative; 
+   padding: 1rem;
+    background-color: #151616;
+    color: white; }
+
+
+.menu-button {
+  position: absolute;
+  left: 1rem;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 24px;
+  width: 30px;
+}
+
+.bar {
+  width: 30px;
+  height: 4px;
+  background-color: white;
+  border-radius: 2px;
+  transition: all 0.3s ease;
+}
+
+.menu-button.open .bar1 {
+  transform: rotate(45deg) translate(5px, 5px);
+}
+
+.menu-button.open .bar2 {
+  opacity: 0;
+}
+
+.menu-button.open .bar3 {
+  transform: rotate(-45deg) translate(6px, -6px);
+}
+
+.heading {
+  font-size: 1.5rem;
+  text-align: center;
+  width: 100%;
+}
+
+.menu-items {
+  position: absolute;
+  top: 60px;
+  left: 1rem;
+  background: #0d0e0f;
+  padding: 0.5rem;
+  border-radius: 4px;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.menu-items a {
+  color: white;
+  text-decoration: none;
+  padding: 0.3rem 0.5rem;
+}
+
+.menu-items a:hover {
+  background: #d5b7b7;
+  
+}
+body.light-mode {
+  background-color: white;
+  color: black;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+body.dark-mode {
+  background-color: #121212;
+  color: white;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.temperature-calculator input {
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.temperature-calculator input:focus {
+  border-color: #007BFF;
+  outline: none;
+}
+
+.temperature-calculator {
+  background-color: #000; /* black background for neon contrast */
+  color: #39ff14; /* neon green text */
+  font-family: 'Courier New', Courier, monospace;
+  padding: 20px;
+  border-radius: 12px;
+  max-width: 400px;
+  margin: 20px auto;
+  box-shadow:
+    0 0 5px #14ff57,
+    0 0 10px #14ff57,
+    0 0 20px #14ff37,
+    0 0 40px rgb(0, 255, 34);
+}
+
+.temperature-calculator h2, 
+.temperature-calculator h3 {
+  text-shadow:
+    0 0 5px #ff144f,
+    0 0 10px #ff1414,
+    0 0 20px #ff1414;
+}
+
+.temperature-calculator label {
+  display: block;
+  margin-top: 15px;
+  font-weight: bold;
+  text-shadow: 0 0 5px #39ff14;
+}
+
+.temperature-calculator input {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+  font-size: 1rem;
+  background-color: #111;
+  border: 2px solid #1447ff;
+  border-radius: 6px;
+  color: #1453ff;
+  text-shadow: 0 0 5px #1443ff;
+  outline: none;
+  transition: border-color 0.3s ease;
+}
+
+.temperature-calculator input:focus {
+  border-color: #0ff;
+  box-shadow:
+    0 0 5px #0ff,
+    0 0 10px #0ff;
+}
+
+.error-message {
+  color: #ff007f; /* neon pink */
+  text-shadow:
+    0 0 5px #ff007f,
+    0 0 10px #ff007f;
+  margin-top: 8px;
+  font-weight: bold;
+}
+
+
+
+
